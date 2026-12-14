@@ -1,6 +1,7 @@
 Gerenciador Financeiro 💰
 Integrantes
-Nome do Integrante 1
+Nome do Integrante
+Fabricio Augusto
 
 Trilha
 Desenvolvimento com Dart
