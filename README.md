@@ -1,6 +1,6 @@
 Gerenciador Financeiro 💰
 Integrantes
-Nome do Integrante 1
+Nome do Integrante: Fabricio A S Mendes
 
 Trilha
 Desenvolvimento com Dart
