@@ -1,13 +1,8 @@
 Gerenciador Financeiro 💰
-<<<<<<< HEAD
-Integrantes
-Nome do Integrante
-Fabricio Augusto
-=======
 
 
 Nome do Integrante: Fabricio A S Mendes
->>>>>>> 40cc5a7914c13aec16d67b0f786de866e0d61d89
+
 
 Trilha
 Desenvolvimento com Dart
